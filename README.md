@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://vaibbhubb.in/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ladakh-still.jpg">
-      <img src="./assets/ladakh.gif" width="100%" alt="Visit Vaibhav’s website. Prayer flags flutter over a lake in Ladakh as a hiker watches the sunset.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/quiet-hours.png">
+      <img src="./assets/quiet-hours.gif" width="100%" alt="Quiet Hours: moonlit hills, an open notebook, a chessboard, and a steaming cup of tea.">
     </picture>
   </a>
 </p>
@@ -15,38 +15,30 @@
 </p>
 
 <p align="center">
-  <a href="https://vaibbhubb.in/"><img src="./assets/website.svg" width="248" alt="Explore vaibbhubb.in"></a>
+  <a href="https://vaibbhubb.in/"><strong>Explore my website ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://vaibbhubb.in/about/">About me</a>
 </p>
 
 [**My website**](https://vaibbhubb.in/) is the project I keep coming back to. It’s where I practise designing for small screens, share [my apps](https://vaibbhubb.in/#apps) and write about things like [why I love maths](https://vaibbhubb.in/mathematics/).
 
-**I vibe-code.** AI writes all the code for my website and apps. I decide what to build, describe how it should work, test it on my phone and come back with oddly specific requests.
+**I vibe-code.** I decide what to build, use AI to turn the idea into code, then test it myself and come back with oddly specific requests. My gym sessions are a surprisingly good test plan.
 
-## What I’m practising
+## What I’m building
 
-<table>
-  <tr>
-    <td align="center" width="76"><a href="https://vaibbhubb.in/workout/"><img src="./assets/workout.svg" width="52" alt="Workout"></a></td>
-    <td>
-      <strong><a href="https://vaibbhubb.in/workout/">Workout ↗</a></strong> &nbsp;·&nbsp; Android &nbsp;·&nbsp; <a href="https://github.com/vaibbhubb/Workout">Source</a><br>
-      What if the bench is taken? I want to find another exercise for the same muscle in a couple of taps. I’m using my gym sessions to test what works.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><a href="https://vaibbhubb.in/money/"><img src="./assets/money.svg" width="52" alt="Money"></a></td>
-    <td>
-      <strong><a href="https://vaibbhubb.in/money/">Money ↗</a></strong> &nbsp;·&nbsp; Android &nbsp;·&nbsp; <a href="https://github.com/vaibbhubb/Money">Source</a><br>
-      Where did my money go this month? I’m learning how to show spending and savings across accounts without making someone scroll through every transaction.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><a href="https://chat.vaibbhubb.in/"><img src="./assets/chat.svg" width="52" alt="AI Vaibhav"></a></td>
-    <td>
-      <strong><a href="https://chat.vaibbhubb.in/">AI Vaibhav ↗</a></strong> &nbsp;·&nbsp; Web &nbsp;·&nbsp; <a href="https://github.com/vaibbhubb/Chatbot">Source</a><br>
-      Can a chatbot sound like me? I’m experimenting with prompts and tone. Sign in and ask it about one of my projects to see how close it gets.
-    </td>
-  </tr>
-</table>
+### 🏋️ Workout · Android
+What if the bench is taken? Browse exercises by muscle, check the form photos, and pick a substitute. I use it to log my sets, meals, and sleep.
+
+[See screenshots](https://vaibbhubb.in/workout/) · [Download the APK](https://github.com/vaibbhubb/Workout/releases/latest) · [Source](https://github.com/vaibbhubb/Workout)
+
+### 💸 Money · Android
+Where did my money go this month? Money helps me track spending and balances without scrolling through every transaction. Log manually or import supported bank alerts from Gmail.
+
+[See screenshots and download](https://vaibbhubb.in/money/) · [Source](https://github.com/vaibbhubb/Money)
+
+### 💬 AI Vaibhav · Web
+Can a chatbot sound like me? I’m experimenting with prompts and tone. Ask it about one of my projects and see how close it gets.
+
+[Try it](https://chat.vaibbhubb.in/) · [Source](https://github.com/vaibbhubb/Chatbot)
 
 I also keep my [SQL notes](https://github.com/vaibbhubb/SQL-Notes) and [practice problems](https://github.com/vaibbhubb/Leet-Ranker) here.
 
