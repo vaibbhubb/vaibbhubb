@@ -1,89 +1,69 @@
-# Hey, I'm Vaibhav Gupta 👋
-
-**B.Sc. (PCM) · 5th semester · Kumaun University, Uttarakhand, India**
-
-Of the P, C and M, you'll usually find me with the P and the M: **Physics and Mathematics**. I'm a student, curious about how things work and always looking for something new to learn.
-
-## 🌐 [vaibbhubb.in — My personal website](https://vaibbhubb.in/)
-
-This is my little corner of the internet. It brings together my academic interests, hobbies, notes, projects and the things I've been experimenting with. If you want to know more about me, start here.
-
-[About me](https://vaibbhubb.in/about/) · [College & study resources](https://vaibbhubb.in/clg/) · [My apps](https://vaibbhubb.in/#apps) · [LinkedIn](https://www.linkedin.com/in/vaibbhubb/)
-
-## What I've been up to lately
-
-### 🏋️ Workout
-
-An Android app inspired by my own gym sessions. It includes a weekly workout routine, exercise illustrations, a muscle-group library, set and rep logging, meal tracking and progress history. I wanted something I would actually use every day.
-
-**[Download Workout for Android (APK)](https://github.com/vaibbhubb/Workout/releases/download/v1.8.0/Workout-1.8.0.apk)** · [Screenshots & details](https://vaibbhubb.in/workout/) · [GitHub repository](https://github.com/vaibbhubb/Workout)
-
-### 💰 Money
-
-A personal finance app for keeping track of balances, spending and savings. It supports manual entries and optional imports from supported bank alerts, so I can better understand where my money goes.
-
-**[Download Money for Android (APK)](https://github.com/vaibbhubb/Money/releases/download/v1.1.0/app-debug.apk)** · [Screenshots & details](https://vaibbhubb.in/money/) · [GitHub repository](https://github.com/vaibbhubb/Money)
-
-### 🔎 My website & SEO
-
-Beyond putting a website online, I've been learning how search engines discover it. I've worked on sitemaps, indexing through Google Search Console, page structure and making my website easier to use across devices.
-
-[Visit my website](https://vaibbhubb.in/) · [Website repository](https://github.com/vaibbhubb/Portfolio-Website)
-
-### 💬 AI Vaibhav
-
-An experiment in whether a chatbot can capture the way I communicate. I'm exploring AI, prompts and how different instructions affect the response.
-
-[Try the chatbot](https://chat.vaibbhubb.in/) · [GitHub repository](https://github.com/vaibbhubb/Chatbot)
-
-## A little equation goes a long way
-
-### Mathematics
-
-I like the way a few symbols can express an entire idea. Take the condition for a function to be continuous at a point:
-
-$$
-\lim_{x \to a} f(x) = f(a)
-$$
-
-Something that looks so small can lead to an entire discussion about limits, functions and the behavior of a graph. Linear algebra is another rabbit hole I've been exploring lately: vectors, transformations, eigenvalues and how a change of basis changes the way we describe the same thing.
-
-[More about my interest in mathematics](https://vaibbhubb.in/mathematics/)
-
-### Physics
-
-$$
-E = mc^2
-$$
-
-I'm intrigued by how a relation so simple can tell us that mass itself has an energy equivalent. Physics makes me ask what is actually happening; mathematics gives me a language to understand it.
-
-I enjoy spending time on questions like these, not just memorizing the answers.
-
-## Learning as I go
-
-- **SQL** — queries, databases and learning how to make sense of data. [My SQL notes](https://github.com/vaibbhubb/SQL-Notes)
-- **Python** — I've learned the fundamentals and continue to practise problem-solving.
-- **Git & GitHub** — learning how to manage, organize and share my work. [My Git notes](https://github.com/vaibbhubb/Git-and-Github)
-- **AI & vibe coding** — I don't know how to write everything from scratch yet. I describe what I want to make, work with AI to build it, test the result, and keep asking questions until I understand a little more.
-
-I'm here on GitHub mainly to **explore**. Some ideas turn into apps, some into experiments, and some just teach me what not to do next time.
-
-## Other things I enjoy
-
-♟️ **Chess.** After roughly 1,800 games, I finally crossed 1,000 rapid. My original idea of progress was a straight line, $y = mx + c$ with $m > 0$. Looking at my rating graph, I think a piecewise function is a much better model.
-
-[My chess journey](https://vaibbhubb.in/chess/) · [Challenge me on Chess.com](https://www.chess.com/member/vaibbhubb)
-
-🏋️ **The gym.** A place to work on myself, and occasionally the inspiration for another little project.
-
-## Find me elsewhere
-
-[Personal website](https://vaibbhubb.in/) · [LinkedIn](https://www.linkedin.com/in/vaibbhubb/) · [Chess.com](https://www.chess.com/member/vaibbhubb) · [All my repositories](https://github.com/vaibbhubb?tab=repositories)
-
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/quiet-hours.png">
-    <img src="./assets/quiet-hours.gif" width="70%" alt="Quiet Hours: moonlit hills, an open notebook, a chessboard, and a steaming cup of tea.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/meadow-still.jpg">
+    <img src="./assets/meadow-day-night.gif" width="100%" alt="A quiet green meadow overlooking a valley. A lone figure watches the sky cycle from daylight to sunset, moonlight and sunrise.">
   </picture>
+</p>
+
+# Hey, I'm Vaibhav Gupta! 👋
+
+**🎓 B.Sc. (PCM) | 5th semester | Kumaun University, Uttarakhand, India**
+
+Of the P, C and M, I'm usually drawn to the **P and the M**. A student who likes figuring things out, exploring ideas and learning something new along the way.
+
+## 🌐 [vaibbhubb.in](https://vaibbhubb.in/)
+
+My little corner of the internet, where you'll find my interests, college resources, projects and more about me.
+
+[🏠 Website](https://vaibbhubb.in/) · [👤 About me](https://vaibbhubb.in/about/) · [📚 Study resources](https://vaibbhubb.in/clg/) · [💼 LinkedIn](https://www.linkedin.com/in/vaibbhubb/)
+
+## ✨ Recent experiments
+
+- **🏋️ Workout:** My Android gym companion. Exercise illustrations, muscle groups, meal logs and workout progress.<br>
+  [**Download APK**](https://github.com/vaibbhubb/Workout/releases/download/v1.8.0/Workout-1.8.0.apk) · [Screenshots](https://vaibbhubb.in/workout/) · [Source](https://github.com/vaibbhubb/Workout)
+- **💸 Money:** Tracking spending, balances and savings across accounts.<br>
+  [**Download APK**](https://github.com/vaibbhubb/Money/releases/download/v1.1.0/app-debug.apk) · [Screenshots](https://vaibbhubb.in/money/) · [Source](https://github.com/vaibbhubb/Money)
+- **🔍 Website & SEO:** Exploring design, Google Search Console, sitemaps and search visibility.<br>
+  [Visit website](https://vaibbhubb.in/) · [Source](https://github.com/vaibbhubb/Portfolio-Website)
+- **🤖 AI Vaibhav:** Can a chatbot capture the way I communicate? An experiment with prompts and AI.<br>
+  [Try it](https://chat.vaibbhubb.in/) · [Source](https://github.com/vaibbhubb/Chatbot)
+
+## ∞ A little equation goes a long way
+
+**Mathematics** — a whole idea about continuity expressed in one line:
+
+$$
+\lim_{x\to a} f(x)=f(a)
+$$
+
+I'm fascinated by functions, vectors, transformations and the logic behind them. [More about maths ↗](https://vaibbhubb.in/mathematics/)
+
+**Physics** — how can something so simple say so much about mass and energy?
+
+$$
+E=mc^2
+$$
+
+Physics makes me ask what's happening; mathematics gives me a language to understand it.
+
+## 🧠 Learning by doing
+
+`SQL` · `Python` · `Git & GitHub` · `AI` · `Vibe coding`
+
+I've learned the basics of SQL and Python. I don't know how to write everything myself yet, so I describe ideas, build with AI, test the result and keep asking questions. I'm here on GitHub mainly to **explore**.
+
+[SQL notes](https://github.com/vaibbhubb/SQL-Notes) · [Git notes](https://github.com/vaibbhubb/Git-and-Github) · [Coding practice](https://github.com/vaibbhubb/Leet-Ranker)
+
+## 🌱 Beyond academics
+
+- ♟️ **Chess:** It took me around 1,800 games to reach 1,000 rapid. I thought progress was $y=mx+c$ with $m>0$. Turns out a piecewise function fits my rating graph much better. [My chess journey](https://vaibbhubb.in/chess/)
+- 🏋️ **Gym:** Working on myself, one session at a time.
+
+---
+
+<p align="center">
+  <a href="https://vaibbhubb.in/"><b>🌐 vaibbhubb.in</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vaibbhubb/">💼 LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.chess.com/member/vaibbhubb">♟️ Play me at chess</a> &nbsp;·&nbsp;
+  <a href="https://github.com/vaibbhubb?tab=repositories">📂 Repositories</a>
 </p>
